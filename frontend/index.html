@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Conductores y Automóviles</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Conductores y Automóviles</h1>
+
+  <section>
+    <h2>Todos los conductores</h2>
+    <button data-accion="conductores">Cargar conductores</button>
+    <div id="resultado-conductores" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Todos los automóviles</h2>
+    <button data-accion="automoviles">Cargar automóviles</button>
+    <div id="resultado-automoviles" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Conductores sin auto (menores de cierta edad)</h2>
+    <label for="input-edad">Edad máxima:</label>
+    <input type="number" id="input-edad" placeholder="ej: 30" />
+    <button data-accion="conductoressinauto">Buscar</button>
+    <div id="resultado-conductoressinauto" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Solitos (conductores sin auto y autos sin conductor)</h2>
+    <button data-accion="solitos">Cargar solitos</button>
+    <div id="resultado-solitos" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Buscar automóvil por patente</h2>
+    <label for="input-patente">Patente exacta:</label>
+    <input type="text" id="input-patente" placeholder="ej: HXJH55" />
+    <button data-accion="patente">Buscar</button>
+    <div id="resultado-patente" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Buscar automóviles por inicio de patente</h2>
+    <label for="input-inicio">Letra o prefijo:</label>
+    <input type="text" id="input-inicio" placeholder="ej: H" />
+    <button data-accion="iniciopatente">Buscar</button>
+    <div id="resultado-iniciopatente" class="resultado"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
